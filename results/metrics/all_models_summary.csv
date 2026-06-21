@@ -1,0 +1,4 @@
+Model,MAE,MSE,RMSE,R2
+linear_regression,2.83,14.8635,3.8553,0.8199
+random_forest,1.1411,3.1166,1.7654,0.9622
+gradient_boosting,1.254,3.3596,1.8329,0.9593
